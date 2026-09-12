@@ -1,7 +1,7 @@
 package com.springai.openai.config;
 
 import com.springai.openai.advisor.TokenUsageAuditAdvisor;
-import com.springai.openai.controller.section5.WebSearchDocumentRetriever;
+import com.springai.openai.reg.WebSearchDocumentRetriever;
 import org.springframework.ai.chat.client.ChatClient;
 import org.springframework.ai.chat.client.advisor.MessageChatMemoryAdvisor;
 import org.springframework.ai.chat.client.advisor.SimpleLoggerAdvisor;

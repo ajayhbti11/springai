@@ -3,6 +3,7 @@ package com.springai.openai.config;
 import java.util.concurrent.TimeUnit;
 import okhttp3.OkHttpClient;
 import org.springframework.ai.chat.client.ChatClient;
+import org.springframework.ai.chat.model.ChatModel;
 import org.springframework.ai.ollama.OllamaChatModel;
 import org.springframework.ai.openai.OpenAiChatModel;
 import org.springframework.beans.factory.annotation.Qualifier;
@@ -37,6 +38,12 @@ public class ChatClientConfig {
     public RestClient.Builder restClientBuilder(OkHttpClient okHttpClient) {
         return RestClient.builder()
                 .requestFactory(new OkHttp3ClientHttpRequestFactory(okHttpClient));
+    }
+
+    @Bean
+    @Primary
+    public ChatModel primaryChatModel(OpenAiChatModel openAiChatModel) {
+        return openAiChatModel;
     }
 
     @Bean

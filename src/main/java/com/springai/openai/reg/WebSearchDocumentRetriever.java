@@ -1,4 +1,4 @@
-package com.springai.openai.controller.section5;
+package com.springai.openai.reg;
 
 import com.fasterxml.jackson.databind.PropertyNamingStrategies;
 import com.fasterxml.jackson.databind.annotation.JsonNaming;
